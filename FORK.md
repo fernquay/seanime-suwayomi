@@ -8,6 +8,7 @@ Sync command (in a local clone): `git remote add upstream https://github.com/okt
 
 ## Overlay folders (ours, new files only)
 - FORK.md
+- lefthook.yml: Betterleaks on commit and push (run `lefthook install` once per clone)
 
 ## Extension points we use
 - None.

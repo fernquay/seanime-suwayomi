@@ -1,0 +1,10 @@
+# Maintained checks only, run by lefthook. New clone: `lefthook install`.
+pre-commit:
+  jobs:
+    - name: betterleaks
+      run: betterleaks fs {staged_files} --redact --no-banner
+
+pre-push:
+  jobs:
+    - name: betterleaks
+      run: betterleaks git . --revision origin/main..HEAD --redact --no-banner
