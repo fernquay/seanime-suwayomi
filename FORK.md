@@ -17,6 +17,7 @@ Sync command (in a local clone): `git remote add upstream https://github.com/okt
 | File | Why | Hook considered | Forwarded | Exit plan | Last-Update |
 |---|---|---|---|---|---|
 | .gitignore | Ignore key and secret files (house secret floor) | none | no | keep | 2026-12-15 |
+| src/provider.js, dist/ (built by `node build.js`) | Log in to a Suwayomi server in `ui_login` (multi-user) mode, which ignores Basic auth on its API | none | no | drop when upstream supports it | 2026-12-25 |
 
 ## Carried upstream-bound changes
 None.
