@@ -8,7 +8,7 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 
-const REPO = "oktavianto/seanime-suwayomi";
+const REPO = "fernquay/seanime-suwayomi"; // our fork: updates must not replace the ui_login patch
 const BRANCH = "main";
 const AUTHOR = "oktavianto";
 const VERSION = "1.0.0";              // both manifests ship together

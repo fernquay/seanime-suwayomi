@@ -2,7 +2,7 @@
 # Fork of seanime-suwayomi (https://github.com/oktavianto/seanime-suwayomi), licence MIT
 Fork point: cfef040 on 2026-11-08. Last synced: cfef040 on 2026-12-15. Gap: 0 commits.
 
-Purpose: a parked fork kept only as a bookmark. Nothing we run uses it (checked 2026-12-15 in personal-infra, mkb-vpsops, mkb-agentops, mkb-winops and Coolify). Seanime is a removed and banned program in mkb-winops.
+Purpose: in use. Carries our `ui_login` patch, so the Seanime extensions can sign in to a multi-user Suwayomi server. An extension installed from our `dist/` takes its updates from this repo.
 
 Sync command (in a local clone): `git remote add upstream https://github.com/oktavianto/seanime-suwayomi.git && git fetch upstream --tags && git merge upstream/main`.
 
@@ -17,6 +17,7 @@ Sync command (in a local clone): `git remote add upstream https://github.com/okt
 | File | Why | Hook considered | Forwarded | Exit plan | Last-Update |
 |---|---|---|---|---|---|
 | .gitignore | Ignore key and secret files (house secret floor) | none | no | keep | 2026-12-15 |
+| build.js (`REPO`) | The manifests point at this repo, so an upstream release does not replace the `ui_login` patch in an installed extension | none | no | drop with the `ui_login` patch | 2026-12-27 |
 | src/provider.js, dist/ (built by `node build.js`) | Log in to a Suwayomi server in `ui_login` (multi-user) mode, which ignores Basic auth on its API | none | no | drop when upstream supports it | 2026-12-25 |
 
 ## Carried upstream-bound changes
