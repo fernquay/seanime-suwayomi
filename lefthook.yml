@@ -8,3 +8,10 @@ pre-push:
   jobs:
     - name: betterleaks
       run: betterleaks git . --revision origin/main..HEAD --redact --no-banner
+    - name: manifests-point-at-fork
+      run: conftest test dist/*.json --policy policy
+    # build.yml's two commands, run here too.
+    - name: dist-up-to-date
+      run: node scripts/check.js
+    - name: plugin-simulation
+      run: node scripts/test.js
