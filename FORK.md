@@ -4,11 +4,14 @@ Fork point: cfef040 on 2026-11-08. Last synced: cfef040 on 2026-12-15. Gap: 0 co
 
 Purpose: in use. Carries our `ui_login` patch, so the Seanime extensions can sign in to a multi-user Suwayomi server. An extension installed from our `dist/` takes its updates from this repo.
 
+Install URL of this fork (the READMEs are upstream's and give the upstream URL, which lacks the patch): `https://raw.githubusercontent.com/fernquay/seanime-suwayomi/main/dist/suwayomi-launcher.json`
+
 Sync command (in a local clone): `git remote add upstream https://github.com/oktavianto/seanime-suwayomi.git && git fetch upstream --tags && git merge upstream/main`.
 
 ## Overlay folders (ours, new files only)
 - FORK.md
-- lefthook.yml: Betterleaks on commit and push (run `lefthook install` once per clone)
+- lefthook.yml: Betterleaks on commit and push; on push also `scripts/check.js`, `scripts/test.js` and the manifest policy (run `lefthook install` once per clone; needs `betterleaks`, `conftest`, Node.js)
+- policy/: conftest rule that the manifests in `dist/` point at this fork
 
 ## Extension points we use
 - None.
